@@ -1,0 +1,20 @@
+
+
+// Task- 6 write a program that will print sum of all the Number
+
+var i=1;
+var sum=0;
+while(i<=20){
+    if(i%3==0 && i%5==0)
+        {
+            document.write('    ' + i);
+            sum=sum+i;
+
+        }
+        i=i+1;
+}
+
+document.write(sum);
+document.write('<h1> End </h1>');
+
+
